@@ -23,7 +23,8 @@ Earlier Tomcat integrations are retained as legacy releases.
 
 ## Java Support
 
-Java 11 through 27 is supported.
+- Java 11 through 27 is supported for tomcat 9 and 10.
+- Java 17 through 27 is supported for tomcat 11.
 
 ## Releases
 
