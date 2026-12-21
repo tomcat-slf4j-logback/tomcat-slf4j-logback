@@ -131,10 +131,6 @@ For users to get release, use dependency as follows.
 
 The tomcat-slfj4-logback binary must be renamed as tomcat-juli to use within a tomcat build.
 
-## Site Page
-
-Site page is located [here](https://tomcat-slf4j-logback.github.io/tomcat-slf4j-logback/)
-
 ## Details
 
 This project allows using SLF4J and Logback in Apache Tomcat absolutely without the need for commons-
