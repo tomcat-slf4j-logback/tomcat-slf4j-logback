@@ -181,7 +181,7 @@ Type:
 
     mvn clean install
 
-Tomcat versions for 9, 10, and 11 will build from their respective modules.  Tomcat 6, 7, 8, and 8.5 are no longer provided on repo.
+Tomcat versions for 9, 10, and 11 will build from their respective modules.
 
 And move tomcat-juli JAR for your tomcat version from `target` directory to `$CATALINA_HOME/bin` directory.
 
