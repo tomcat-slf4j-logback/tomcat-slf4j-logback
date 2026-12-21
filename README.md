@@ -1,4 +1,4 @@
-﻿# Tomcat + SLF4J + Logback #
+﻿# Tomcat + SLF4J + Logback
 
 [![Eclipse](https://img.shields.io/badge/license-Eclipse-blue.svg)](https://www.eclipse.org/legal/epl-v10.html)
 [![Project Stats](https://www.openhub.net/p/tomcat-slf4j-logback/widgets/project_thin_badge.gif)](https://www.openhub.net/p/tomcat-slf4j-logback)
@@ -6,7 +6,7 @@
 
 Tomcat SLF4J Logback is a drop in replacement to tomcat allowing full all internal logging to use our favorite slf4j/logback libraries.
 
-## MODULE PROJECTS ##
+## MODULE PROJECTS
 
 This was the releases repository for the Tomcat Slf4j Logback Project.  Please refer to [tomcat-slf4j-logback](https://github.com/tomcat-slf4j-logback) top level project for access to specific repos.  Use maven central for downloads.
 
@@ -15,24 +15,24 @@ This was the releases repository for the Tomcat Slf4j Logback Project.  Please r
 Active development currently targets Apache Tomcat 9, 10, and 11.
 Earlier Tomcat integrations are retained as legacy releases.
 
-## LOGBACK NOTICE ##
+## LOGBACK NOTICE
 
 As of logback 1.1.7, it is no longer necessary to include `${catalina.home}` in server.xml for logback-access.  We have also realligned our code to better match logback in all ways.
 Throughout this documentation you will read about the prior setup and the new setup.  Both should work without problems.
 
-## PRE-BUILD NOTICE ##
+## PRE-BUILD NOTICE
 
 Drop in support 'server.xml' is correct on latest release.  Issues existed in tomcat 8.5 and 9.0 with Jasper listener being present.  Remove that listener to use older builds.
 
-## Java Support ##
+## Java Support
 
 Java 11 through 27 is supported.
 
-## RELEASES ##
+## RELEASES
 
 Releases are grouped by tomcat version.  Pick the version most appropriate to your use-case.  If you would like a pre-built version not listed please open an issue.  Both github releases and maven central are listed below.
 
-### NOTE: The github releases all say tomcat10 (latest) but resolve to version you want per label (left side) ###
+### NOTE: The github releases all say tomcat10 (latest) but resolve to version you want per label (left side)
 
 [![Tomcat 9](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?filter=tomcat9&label=Tomcat%209)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat9)
 [![Maven Central](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)
@@ -61,7 +61,7 @@ These versions are no longer actively maintained.
 [![tomcat85](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?label=tomcat85)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat85)
 [![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat85-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat85-slf4j-logback)
 
-## Quick Start ##
+## Quick Start
 
 If you quickly want to configure Tomcat to use Slf4J and Logback, just download latest package available
 from github [releases](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases)
@@ -118,12 +118,12 @@ from `$CATALINA_HOME/conf/server.xml`.
 
 Final step: run `$CATALINA_HOME/bin/startup.sh` (or `startup.bat`). Voila!
 
-## Git Bash ##
+## Git Bash
 
 Git Bash in Windows now supports *nix based running.  This was accomplished by removing undocumented logback
 setting `file:` from logback.configurationFile.
 
-## Maven Central Distribution ##
+## Maven Central Distribution
 
 Maven central distribution is available.  Zip binaries contain same as github releases.  Below are tomcat-juli jars.
 
@@ -187,11 +187,11 @@ For users to get release, use dependency as follows.
 
 The tomcat-slfj4-logback binary must be renamed as tomcat-juli to use within a tomcat build.
 
-## Site Page ##
+## Site Page
 
 Site page is located [here](https://tomcat-slf4j-logback.github.io/tomcat-slf4j-logback/)
 
-## Details ##
+## Details
 
 This project allows using SLF4J and Logback in Apache Tomcat absolutely without the need for commons-
 logging, log4j, and java.util.logging.
@@ -237,7 +237,7 @@ Prior builds of this project contained 4 separate jars where tomcat-juli noted t
 order to avoid further touching of tomcat configuration files for security purposes.  Current build 
 results in a single tomcat-juli file and thus no longer requires this.
 
-## Installation ##
+## Installation
 
 Launching the build requires Maven install - everything will be downloaded upon build.  See individual repos for building modules.
 
@@ -269,7 +269,7 @@ tested on older copies.  It works using the bat or sh in this mode.
 
     -Djuli-logback.configurationFile=<logback.xml location>
 
-## Configuration ##
+## Configuration
 
 Now you can configure whatever logging technology you want for your web applications. I recommend SLF4J
 and Logback because from now on, it will not collide with Tomcat's logging configuration.
@@ -299,9 +299,9 @@ Sample `logback.xml` reflecting the configuration from standard `$CATALINA_HOME/
 can be found in conf/logback.xml from github [releases] (https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases).
 
 
-## Tomcat Customization ##
+## Tomcat Customization
 
-#### Tomcat 6.0.x 7.0.x 8.0.x 8.5.x 9.0.x 10.0.x ####
+#### Tomcat 6.0.x 7.0.x 8.0.x 8.5.x 9.0.x 10.0.x
 
 After unpacking `apache-tomcat-6.0.x.zip`, `apache-tomcat-7.0.x.zip`, `apache-tomcat-8.0.x.zip`, `apache-tomcat-8.5.x.zip`
 `apache-tomcat-9.0.x.zip`, or 'apache-tomcat-10.0.x.zip' one can run Tomcat by executing `$CATALINA_HOME/bin/startup.sh`. This will cause running
@@ -349,7 +349,7 @@ won't cause problems with individual WARs' slf4j+logback configuration, because 
 `logback-classic` which is recommended to reside in `WEB-INF/lib`. The only additional benefit is that WARs
 will see `logback-core` through _common class loader_.
 
-## Using Tomcat in Eclipse ##
+## Using Tomcat in Eclipse
 
 1. Go to Window › Preferences › Server › Runtime Environments and add your server runtime as always
 1. Go to Servers view and add server instance as always
