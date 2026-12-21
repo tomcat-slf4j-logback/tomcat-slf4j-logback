@@ -99,11 +99,6 @@ from `$CATALINA_HOME/conf/server.xml`.
 
 Final step: run `$CATALINA_HOME/bin/startup.sh` (or `startup.bat`). Voila!
 
-## Git Bash
-
-Git Bash in Windows now supports *nix based running.  This was accomplished by removing undocumented logback
-setting `file:` from logback.configurationFile.
-
 ## Maven Central Distribution
 
 Maven central distribution is available.  Zip binaries contain same as github releases.  Below are tomcat-juli jars.
