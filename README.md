@@ -118,8 +118,8 @@ The ZIP package already includes the JAR under that name.
 
 ## Details
 
-This project allows using SLF4J and Logback in Apache Tomcat absolutely without the need for commons-
-logging, log4j, and java.util.logging.
+This project allows Apache Tomcat to use SLF4J and Logback without requiring Commons Logging, Log4j,
+or java.util.logging.
 
 This project's main and only goal is to allow the following:
 
@@ -222,12 +222,12 @@ Sample `logback.xml` reflecting the configuration from standard `$CATALINA_HOME/
 #### Tomcat 9.0.x 10.1.x 11.0.x
 
 After unpacking `apache-tomcat-9.0.x.zip`, `apache-tomcat-10.1.x.zip` or `apache-tomcat-11.0.x.zip` one can run Tomcat by executing `$CATALINA_HOME/bin/startup.sh`.
-This will cause running Tomcat with standard java.util.logging enabled. The standard commandline is:
+This starts Tomcat with standard java.util.logging enabled. The standard commandline is:
 
     "java" \
         -Djava.util.logging.config.file="$CATALINA_HOME/conf/logging.properties"
         -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
-        -classpath "$CATALINA_HOME\bin\bootstrap.jar"
+        -classpath "$CATALINA_HOME/bin/bootstrap.jar"
         -Dcatalina.base="$CATALINA_HOME"
         -Dcatalina.home="$CATALINA_HOME"
         -Djava.io.tmpdir="$CATALINA_HOME"
@@ -245,7 +245,7 @@ Now Tomcat's internal logging goes through `org.apache.juli.logging.org.slf4j` a
 `org.apache.juli.logging.ch.qos.logback` to appenders configured in `$CATALINA_HOME/conf/logback.xml` (or
 whatever file you set `juli-logback.configurationFile` variable to).
 
-The final step is to configure `logback-access`. Now we don't have to deal with package manipulation. Just add:
+The final step is to configure `logback-access`. Now we don't have to deal with package manipulation.
 
 Add the following `Valve` to `$CATALINA_HOME/conf/server.xml` to enable Logback Access logging:
 
