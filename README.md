@@ -30,34 +30,17 @@ Earlier Tomcat integrations are retained as legacy releases.
 
 Releases are grouped by tomcat version.  Pick the version most appropriate to your use-case.  If you would like a pre-built version not listed please open an issue.  Both github releases and maven central are listed below.
 
-### NOTE: The github releases all say tomcat10 (latest) but resolve to version you want per label (left side)
+[![Tomcat 9](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)
 
-[![Tomcat 9](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?filter=tomcat9&label=Tomcat%209)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat9)
-[![Maven Central](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)
+[![Tomcat 10](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)
 
-[![Tomcat 10](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?filter=tomcat10&label=Tomcat%2010)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat10)
-[![Maven Central](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)
-
-[![Tomcat 11](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?filter=tomcat11&label=Tomcat%2011)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat11)
-[![Maven Central](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)
+[![Tomcat 11](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)
 
 ** deprecated releases **
 
 Releases for older Tomcat versions are retained for historical
 reference and remain available through Maven Central and GitHub.
 These versions are no longer actively maintained.
-
-[![tomcat6](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?label=tomcat6)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat6)
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat6-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat6-slf4j-logback)
-
-[![tomcat7](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?label=tomcat7)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat7)
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat7-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat7-slf4j-logback)
-
-[![tomcat8](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?label=tomcat8)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat8)
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat8-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat8-slf4j-logback)
-
-[![tomcat85](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?label=tomcat85)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat85)
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat85-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat85-slf4j-logback)
 
 ## Quick Start
 
