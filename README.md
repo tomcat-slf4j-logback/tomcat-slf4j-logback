@@ -19,7 +19,6 @@ All releases are available from [Maven Central](https://central.sonatype.com/nam
 ## Supported Versions
 
 Active development currently targets Apache Tomcat 9, 10, and 11.
-Earlier Tomcat integrations are retained as legacy releases.
 
 ## Java Support
 
@@ -28,19 +27,13 @@ Earlier Tomcat integrations are retained as legacy releases.
 
 ## Releases
 
-Releases are grouped by tomcat version.  Pick the version most appropriate to your use-case.  If you would like a pre-built version not listed please open an issue.  Both github releases and maven central are listed below.
+Releases are published to Maven Central. Select the artifact matching your Tomcat version.
 
 [![Tomcat 9](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)
 
 [![Tomcat 10](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)
 
 [![Tomcat 11](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)
-
-** deprecated releases **
-
-Releases for older Tomcat versions are retained for historical
-reference and remain available through Maven Central and GitHub.
-These versions are no longer actively maintained.
 
 ## Quick Start
 
@@ -62,7 +55,7 @@ After downloading copy as follows:
 * `bin/setenv.sh` or `bin\setenv.bat` to `$CATALINA_HOME/bin` (this script contains proper variable name
 and doesn't require any changes, unless you have your own version of `setenv.sh`/`setenv.bat` script)
 * `conf/logback.xml` to `$CATALINA_HOME/conf`
-* `conf/logback-access.xml` to `$CATALINA_HOME/conf` (older version was called `logback-access-localhost.xml`)
+* `conf/logback-access.xml` to `$CATALINA_HOME/conf`
 * `conf/server.xml` to `$CATALINA_HOME/conf` (this file contains proper valve and doesn't require any
 changes, unless you have your own version of `server.xml`)
 * `lib/logback-core-*.jar` to `$CATALINA_HOME/lib`
@@ -125,7 +118,7 @@ For users to get release, use dependency as follows.
 </dependency>
 ```
 
-The tomcat-slfj4-logback binary must be renamed as tomcat-juli to use within a tomcat build.
+The tomcat-slfj4-logback binary must be renamed as tomcat-juli to use within a tomcat build when using Maven JAR distribution, not the ZIP package.
 
 ## Details
 
@@ -231,9 +224,8 @@ config file, e.g.:
 Configuration of logback-access doesn't require renamed packages, as the required JARs are loaded from
 _common class loader_.
 
-Sample `logback.xml` reflecting the configuration from standard `$CATALINA_HOME/conf/logging.properties`
-can be found in conf/logback.xml from github [releases] (https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases).
-
+Sample `logback.xml` reflecting the configuration from standard `$CATALINA_HOME/conf/logging.properties` can be found in
+[logback.xml](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback-config/blob/master/src/main/resources/assembly/conf/logback.xml).
 
 ## Tomcat Customization
 
@@ -271,7 +263,7 @@ Add the following `Valve` to `$CATALINA_HOME/conf/server.xml` to enable Logback 
 
     <Valve className="ch.qos.logback.access.tomcat.LogbackValve" quiet="true" />
 
-to `$CATALINA_HOME/conf/server.xml`, place properly configured `logback-access-localhost.xml` on
+to `$CATALINA_HOME/conf/server.xml`, place properly configured `logback-access.xml` on
 `$CATALINA_HOME/conf` and place `logback-core` and `logback-access` JARs into `$CATALINA_HOME/lib`. This
 won't cause problems with individual WARs' slf4j+logback configuration, because `logback.xml` is read by
 `logback-classic` which is recommended to reside in `WEB-INF/lib`. The only additional benefit is that WARs
