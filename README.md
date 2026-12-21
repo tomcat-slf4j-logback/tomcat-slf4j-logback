@@ -21,11 +21,6 @@ All releases are available from [Maven Central](https://central.sonatype.com/nam
 Active development currently targets Apache Tomcat 9, 10, and 11.
 Earlier Tomcat integrations are retained as legacy releases.
 
-## Logback Notice
-
-As of logback 1.1.7, it is no longer necessary to include `${catalina.home}` in server.xml for logback-access.  We have also realligned our code to better match logback in all ways.
-Throughout this documentation you will read about the prior setup and the new setup.  Both should work without problems.
-
 ## Pre-Build Notice
 
 Drop in support 'server.xml' is correct on latest release.  Issues existed in tomcat 8.5 and 9.0 with Jasper listener being present.  Remove that listener to use older builds.
