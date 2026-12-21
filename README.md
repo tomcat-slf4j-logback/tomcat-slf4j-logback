@@ -6,9 +6,15 @@
 
 Tomcat SLF4J Logback is a drop-in replacement for Tomcat JULI, allowing Tomcat's internal logging to use SLF4J and Logback.
 
-## Module Projects
+## Modules
 
-This was the releases repository for the Tomcat Slf4j Logback Project.  Please refer to [tomcat-slf4j-logback](https://github.com/tomcat-slf4j-logback) top level project for access to specific repos.  Use maven central for downloads.
+The project provides separate modules for each supported Tomcat version:
+
+- [Tomcat 9](https://github.com/tomcat-slf4j-logback/tomcat9-slf4j-logback)
+- [Tomcat 10](https://github.com/tomcat-slf4j-logback/tomcat10-slf4j-logback)
+- [Tomcat 11](https://github.com/tomcat-slf4j-logback/tomcat11-slf4j-logback)
+
+All releases are available from [Maven Central](https://central.sonatype.com/namespace/com.github.tomcat-slf4j-logback).
 
 ## Supported Versions
 
