@@ -2,9 +2,8 @@
 
 [![Eclipse](https://img.shields.io/badge/license-Eclipse-blue.svg)](https://www.eclipse.org/legal/epl-v10.html)
 [![Project Stats](https://www.openhub.net/p/tomcat-slf4j-logback/widgets/project_thin_badge.gif)](https://www.openhub.net/p/tomcat-slf4j-logback)
-[![Github All Releases](https://img.shields.io/github/downloads/tomcat-slf4j-logback/tomcat-slf4j-logback/total.svg)]()
 
-Tomcat SLF4J Logback is a drop-in replacement for Tomcat JULI, allowing Tomcat's internal logging to use SLF4J and Logback.  Logback Access is provided for convenience only.
+Tomcat SLF4J Logback is a drop-in replacement for Tomcat JULI, allowing Tomcat's internal logging to use SLF4J and Logback. Logback Access is provided for convenience only.
 
 ## Modules
 
@@ -22,8 +21,8 @@ Active development currently targets Apache Tomcat 9, 10, and 11.
 
 ## Java Support
 
-- Java 11 through 27 is supported for tomcat 9 and 10.
-- Java 17 through 27 is supported for tomcat 11.
+- Java 11 through 27 is supported for Tomcat 9 and 10.
+- Java 17 through 27 is supported for Tomcat 11.
 
 ## Releases
 
@@ -92,7 +91,7 @@ Final step: run `$CATALINA_HOME/bin/startup.sh` (or `startup.bat`). Voila!
 
 Official distributions are published to Maven Central.  Below are tomcat-juli jars.
 
-For users to get release, use dependency as follows.
+To use the Maven artifact, add the dependency for your Tomcat version:
 
 ```xml
 <dependency>
@@ -118,7 +117,8 @@ For users to get release, use dependency as follows.
 </dependency>
 ```
 
-The tomcat-slfj4-logback binary must be renamed as tomcat-juli to use within a tomcat build when using Maven JAR distribution, not the ZIP package.
+When using the Maven JAR distribution, rename the downloaded JAR to `tomcat-juli.jar` before placing it in `$CATALINA_HOME/bin`.
+The ZIP package already includes the JAR under that name.
 
 ## Details
 
@@ -135,7 +135,7 @@ This project's main and only goal is to allow the following:
 * make possible to use independent configuration of slf4j+logback from all web applications which may carry
   their own slf4j-api, logback-core, and logback-classic in their `WEB-INF/lib` directory.
 
-Using only Mavens `pom.xml` file, proper source JARs are downloaded from maven repository and unpacked.
+Using only Maven's `pom.xml` file, proper source JARs are downloaded from maven repository and unpacked.
 Then all classes are refactored under `org.apache.juli.logging` package/subpackages and then compiled.
 
 To allow web applications to use their own slf4j-api and logback-classic, classes used by Tomcat (particularly
@@ -162,13 +162,9 @@ as commons-logging is transformed in Tomcat's build process. It is eventually co
 * `logback-core` - core Logback JAR.
 * `logback-classic` - actual SLF4J binding JAR.
 
-Prior builds of this project contained 4 separate jars where tomcat-juli noted these in the manifest in
-order to avoid further touching of tomcat configuration files for security purposes.  Current build 
-results in a single tomcat-juli file and thus no longer requires this.
-
 ## Installation
 
-Launching the build requires Maven install - everything will be downloaded upon build.  See individual repos for building modules.
+Launching the build requires Maven Installation - everything will be downloaded upon build.  See individual repos for building modules.
 
 Type:
 
@@ -191,10 +187,8 @@ Running Tomcat now will use default (very verbose) configuration of Logback. To 
 configuration, run Tomcat with the following system variable (using your favorite method of setting such
 variables - in `catalina.sh`, `setenv.sh` or other):
 
-    -Djuli-logback.configurationFile=file:<logback.xml location>
-
-Alternative to allow git bash, remove the `file:` marker.  This works on newer tomcat versions but has not been
-tested on older copies.  It works using the bat or sh in this mode.
+The `file:` prefix is optional. Both forms work with the Tomcat startup scripts on Windows and Unix-like systems.
+Omitting the prefix also avoids issues when using Git Bash.
 
     -Djuli-logback.configurationFile=<logback.xml location>
 
@@ -231,7 +225,7 @@ Sample `logback.xml` reflecting the configuration from standard `$CATALINA_HOME/
 
 #### Tomcat 9.0.x 10.1.x 11.0.x
 
-After unpacking `apache-tomcat-9.0.x.zip`, `apache-tomcat-10.0.x.zip` or `apache-tomcat-11.0.x.zip` one can run Tomcat by executing `$CATALINA_HOME/bin/startup.sh`.
+After unpacking `apache-tomcat-9.0.x.zip`, `apache-tomcat-10.1.x.zip` or `apache-tomcat-11.0.x.zip` one can run Tomcat by executing `$CATALINA_HOME/bin/startup.sh`.
 This will cause running Tomcat with standard java.util.logging enabled. The standard commandline is:
 
     "java" \
