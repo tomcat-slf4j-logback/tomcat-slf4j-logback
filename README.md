@@ -54,9 +54,6 @@ and extract it into `$CATALINA_HOME`.
 
 **Be advised:** This will replace `server.xml` with the packaged default configuration, including the logging valve.
 
-Some rather old versions are not predefined for direct exploding into $CATALINA_HOME.  If you would like that changed,
-please raise an issue.
-
 The following directions are for manual setup.
 
 After downloading copy as follows:
