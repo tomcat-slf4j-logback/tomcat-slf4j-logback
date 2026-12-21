@@ -6,7 +6,7 @@
 
 Tomcat SLF4J Logback is a drop in replacement to tomcat allowing full all internal logging to use our favorite slf4j/logback libraries.
 
-## MODULE PROJECTS
+## Module Projects
 
 This was the releases repository for the Tomcat Slf4j Logback Project.  Please refer to [tomcat-slf4j-logback](https://github.com/tomcat-slf4j-logback) top level project for access to specific repos.  Use maven central for downloads.
 
@@ -15,12 +15,12 @@ This was the releases repository for the Tomcat Slf4j Logback Project.  Please r
 Active development currently targets Apache Tomcat 9, 10, and 11.
 Earlier Tomcat integrations are retained as legacy releases.
 
-## LOGBACK NOTICE
+## Logback Notice
 
 As of logback 1.1.7, it is no longer necessary to include `${catalina.home}` in server.xml for logback-access.  We have also realligned our code to better match logback in all ways.
 Throughout this documentation you will read about the prior setup and the new setup.  Both should work without problems.
 
-## PRE-BUILD NOTICE
+## Pre-Build Notice
 
 Drop in support 'server.xml' is correct on latest release.  Issues existed in tomcat 8.5 and 9.0 with Jasper listener being present.  Remove that listener to use older builds.
 
@@ -28,7 +28,7 @@ Drop in support 'server.xml' is correct on latest release.  Issues existed in to
 
 Java 11 through 27 is supported.
 
-## RELEASES
+## Releases
 
 Releases are grouped by tomcat version.  Pick the version most appropriate to your use-case.  If you would like a pre-built version not listed please open an issue.  Both github releases and maven central are listed below.
 
