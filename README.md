@@ -44,9 +44,15 @@ These versions are no longer actively maintained.
 
 ## Quick Start
 
-If you quickly want to configure Tomcat to use Slf4J and Logback, just download latest package available
-from github [releases](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases)
-into $CATALINA_HOME.  Be advised doing so will replace server.xml with default version and logging valve!
+If you want to quickly configure Tomcat to use SLF4J and Logback, download the latest ZIP package from
+
+- [Tomcat 9](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)
+- [Tomcat 10](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)
+- [Tomcat 11](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)
+
+and extract it into `$CATALINA_HOME`.
+
+**Be advised:** This will replace `server.xml` with the packaged default configuration, including the logging valve.
 
 Some rather old versions are not predefined for direct exploding into $CATALINA_HOME.  If you would like that changed,
 please raise an issue.
