@@ -79,14 +79,7 @@ just make sure that Tomcat process will have enough privileges to read it.
 
 When using your own preconfigured `server.xml`, the following will need applied.
 
-Add (if using legacy `logback-access-localhost.xml`):
-
-    <Valve className="ch.qos.logback.access.tomcat.LogbackValve" quiet="true"
-       filename="${catalina.home}/conf/logback-access-localhost.xml" />
-
-    note: if using logback 1.1.7+, the `${catalina.home}` can be removed
-
-Add (if using logback defined naming `logback-access.xml` which allows it to auto discover)
+Add the following `Valve` to `$CATALINA_HOME/conf/server.xml` to enable Logback Access logging:
 
     <Valve className="ch.qos.logback.access.tomcat.LogbackValve" quiet="true" />
 
