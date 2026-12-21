@@ -241,11 +241,10 @@ can be found in conf/logback.xml from github [releases] (https://github.com/tomc
 
 ## Tomcat Customization
 
-#### Tomcat 6.0.x 7.0.x 8.0.x 8.5.x 9.0.x 10.0.x
+#### Tomcat 9.0.x 10.1.x 11.0.x
 
-After unpacking `apache-tomcat-6.0.x.zip`, `apache-tomcat-7.0.x.zip`, `apache-tomcat-8.0.x.zip`, `apache-tomcat-8.5.x.zip`
-`apache-tomcat-9.0.x.zip`, or 'apache-tomcat-10.0.x.zip' one can run Tomcat by executing `$CATALINA_HOME/bin/startup.sh`. This will cause running
-Tomcat with standard java.util.logging enabled. The standard commandline is:
+After unpacking `apache-tomcat-9.0.x.zip`, `apache-tomcat-10.0.x.zip` or `apache-tomcat-11.0.x.zip` one can run Tomcat by executing `$CATALINA_HOME/bin/startup.sh`.
+This will cause running Tomcat with standard java.util.logging enabled. The standard commandline is:
 
     "java" \
         -Djava.util.logging.config.file="$CATALINA_HOME/conf/logging.properties"
