@@ -101,7 +101,7 @@ Final step: run `$CATALINA_HOME/bin/startup.sh` (or `startup.bat`). Voila!
 
 ## Maven Central Distribution
 
-Maven central distribution is available.  Zip binaries contain same as github releases.  Below are tomcat-juli jars.
+Official distributions are published to Maven Central.  Below are tomcat-juli jars.
 
 For users to get release, use dependency as follows.
 
