@@ -34,15 +34,14 @@ Releases are grouped by tomcat version.  Pick the version most appropriate to yo
 
 ### NOTE: The github releases all say tomcat10 (latest) but resolve to version you want per label (left side) ###
 
-[![tomcat9](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?label=tomcat9)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat9)
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)
+[![Tomcat 9](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?filter=tomcat9&label=Tomcat%209)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat9)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat9-slf4j-logback)
 
-[![tomcat10](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?label=tomcat10)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat10)
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)
+[![Tomcat 10](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?filter=tomcat10&label=Tomcat%2010)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat10)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat10-slf4j-logback)
 
-[![tomcat11](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?label=tomcat11)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat11)
-[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)
-
+[![Tomcat 11](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?filter=tomcat11&label=Tomcat%2011)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat11)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)](https://central.sonatype.com/artifact/com.github.tomcat-slf4j-logback/tomcat11-slf4j-logback)
 
 ** deprecated releases **
 
