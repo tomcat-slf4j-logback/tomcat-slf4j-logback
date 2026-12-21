@@ -48,7 +48,7 @@ and extract it into `$CATALINA_HOME`.
 
 The following directions are for manual setup.
 
-After downloading copy as follows:
+After downloading, copy the files as follows:
 
 * `bin/tomcat-juli.jar` to `$CATALINA_HOME/bin` (replacing existing `tomcat-juli.jar`)
 * `bin/setenv.sh` or `bin\setenv.bat` to `$CATALINA_HOME/bin` (this script contains proper variable name
@@ -75,15 +75,11 @@ Add the following `Valve` to `$CATALINA_HOME/conf/server.xml` to enable Logback 
 
     <Valve className="ch.qos.logback.access.tomcat.LogbackValve" quiet="true" />
 
-to `$CATALINA_HOME/conf/server.xml`.
-
-Remove:
+by replacing the original Tomcat JULI `Valve`:
 
     <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs"
         prefix="localhost_access_log." suffix=".txt"
         pattern="%h %l %u %t &quot;%r&quot; %s %b" />
-
-from `$CATALINA_HOME/conf/server.xml`.
 
 Final step: run `$CATALINA_HOME/bin/startup.sh` (or `startup.bat`). Voila!
 
@@ -128,7 +124,7 @@ logging, log4j, and java.util.logging.
 This project's main and only goal is to allow the following:
 
 * redirect all `org.apache.commons.logging` (repackaged to `org.apache.juli.logging`) calls to `org.slf4j`
-  (repackaged to `org.apache.juli.logging.org.slf4j`) - i.e. handle internal tomcat logging with slf4j and
+  (repackaged to `org.apache.juli.logging.org.slf4j`) - i.e. handle internal Tomcat logging with slf4j and
   logback binding,
 * make still possible to use logback-access with `logback-access.xml` config - using standard functionality
   of logback-access,
@@ -164,7 +160,7 @@ as commons-logging is transformed in Tomcat's build process. It is eventually co
 
 ## Installation
 
-Launching the build requires Maven Installation - everything will be downloaded upon build.  See individual repos for building modules.
+Building the project requires Maven - everything will be downloaded upon build.  See individual repos for building modules.
 
 Type:
 
@@ -231,7 +227,6 @@ This will cause running Tomcat with standard java.util.logging enabled. The stan
     "java" \
         -Djava.util.logging.config.file="$CATALINA_HOME/conf/logging.properties"
         -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
-        -Djava.endorsed.dirs="$CATALINA_HOME/endorsed"
         -classpath "$CATALINA_HOME\bin\bootstrap.jar"
         -Dcatalina.base="$CATALINA_HOME"
         -Dcatalina.home="$CATALINA_HOME"
@@ -245,7 +240,6 @@ Finally we must configure our tomcat-slf4j-logback integration:
 
 * place our tomcat-juli JAR in `$CATALINA_HOME/bin`
 * add `-Djuli-logback.configurationFile=<logback.xml location>` to `$JAVA_OPTS` in `setenv.sh`
-* if the above add does not work, add `file:` before `<logback.xml location>`
 
 Now Tomcat's internal logging goes through `org.apache.juli.logging.org.slf4j` and 
 `org.apache.juli.logging.ch.qos.logback` to appenders configured in `$CATALINA_HOME/conf/logback.xml` (or
@@ -257,11 +251,11 @@ Add the following `Valve` to `$CATALINA_HOME/conf/server.xml` to enable Logback 
 
     <Valve className="ch.qos.logback.access.tomcat.LogbackValve" quiet="true" />
 
-to `$CATALINA_HOME/conf/server.xml`, place properly configured `logback-access.xml` on
-`$CATALINA_HOME/conf` and place `logback-core` and `logback-access` JARs into `$CATALINA_HOME/lib`. This
-won't cause problems with individual WARs' slf4j+logback configuration, because `logback.xml` is read by
-`logback-classic` which is recommended to reside in `WEB-INF/lib`. The only additional benefit is that WARs
-will see `logback-core` through _common class loader_.
+Place properly configured `logback-access.xml` on `$CATALINA_HOME/conf` and place `logback-core`
+and `logback-access` JARs into `$CATALINA_HOME/lib`. This won't cause problems with individual WARs'
+slf4j+logback configuration, because `logback.xml` is read by `logback-classic` which is recommended
+to reside in `WEB-INF/lib`. The only additional benefit is that WARs will see `logback-core`
+through _common class loader_.
 
 ## Using Tomcat in Eclipse
 
@@ -269,7 +263,7 @@ will see `logback-core` through _common class loader_.
 1. Go to Servers view and add server instance as always
 1. Open server definition (RMB, Open or `F3`) and click <u>open launch configuration</u>
 1. On _Arguments_ tab in _VM arguments_ add
-    `-Djuli-logback.configurationFile="<absolute tomcat home path>/conf/logback.xml"`
+    `-Djuli-logback.configurationFile="<absolute Tomcat home path>/conf/logback.xml"`
 
 That's all. While creating server runtime instance, eclipse generates VM arguments using absolute paths (no
 variables), so just copy the Tomcat home path and add `-Djuli-logback.configurationFile` argument.
