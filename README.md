@@ -150,11 +150,11 @@ Using only Mavens `pom.xml` file, proper source JARs are downloaded from maven r
 Then all classes are refactored under `org.apache.juli.logging` package/subpackages and then compiled.
 
 To allow web applications to use their own slf4j-api and logback-classic, classes used by Tomcat (particularly
-jcl-over-slf4j) must go into different, non-standard packages. According to 
+commons-logging) must go into different, non-standard packages. According to 
 [Tomcat Documentation](https://tomcat.apache.org/tomcat-7.0-doc/class-loader-howto.html#Class_Loader_Definitions)
 web application looks up classes in their `WEB-INF/classes` directory and `WEB-INF/lib/*.jar` files before looking
 them in `$CATALINA_HOME/lib`, but **after** looking them in _system class loader_. So Tomcat needs only to
-have `tomcat-juli` replaced with versions of `jcl-over-slf4j`, `slf4j-api`, `logback-core`, and `logback-classic`
+have `tomcat-juli` replaced with versions of `commons-logging`, `slf4j-api`, `logback-core`, and `logback-classic`
 refactored into different packages.
 
 Finally, in order to keep the classpath clean, I've chosen the method of selecting Logback's configuration file
@@ -168,7 +168,7 @@ as commons-logging is transformed in Tomcat's build process. It is eventually co
    constructing _system class loader_. This JAR is transformed and placed in
    `$CATALINA_HOME/bin/tomcat-juli.jar` file.:
 
-* `jcl-over-slf4j` - commons logging over SLF4J JAR.
+* `commons-logging` - commons logging JAR.
 * `slf4j-api` - main SLF4J JAR.
 * `logback-core` - core Logback JAR.
 * `logback-classic` - actual SLF4J binding JAR.
