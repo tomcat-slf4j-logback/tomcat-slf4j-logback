@@ -21,10 +21,6 @@ All releases are available from [Maven Central](https://central.sonatype.com/nam
 Active development currently targets Apache Tomcat 9, 10, and 11.
 Earlier Tomcat integrations are retained as legacy releases.
 
-## Pre-Build Notice
-
-Drop in support 'server.xml' is correct on latest release.  Issues existed in tomcat 8.5 and 9.0 with Jasper listener being present.  Remove that listener to use older builds.
-
 ## Java Support
 
 Java 11 through 27 is supported.
