@@ -267,14 +267,7 @@ whatever file you set `juli-logback.configurationFile` variable to).
 
 The final step is to configure `logback-access`. Now we don't have to deal with package manipulation. Just add:
 
-Add (if using legacy `logback-access-localhost.xml`):
-
-    <Valve className="ch.qos.logback.access.tomcat.LogbackValve" quiet="true"
-        filename="${catalina.home}/conf/logback-access-localhost.xml" />
-
-    note: if using logback 1.1.7+, the `${catalina.home}` can be removed
-
-Add (if using logback defined naming `logback-access.xml` which allows it to auto discover)
+Add the following `Valve` to `$CATALINA_HOME/conf/server.xml` to enable Logback Access logging:
 
     <Valve className="ch.qos.logback.access.tomcat.LogbackValve" quiet="true" />
 
