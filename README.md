@@ -4,7 +4,7 @@
 [![Project Stats](https://www.openhub.net/p/tomcat-slf4j-logback/widgets/project_thin_badge.gif)](https://www.openhub.net/p/tomcat-slf4j-logback)
 [![Github All Releases](https://img.shields.io/github/downloads/tomcat-slf4j-logback/tomcat-slf4j-logback/total.svg)]()
 
-Tomcat SLF4J Logback is a drop-in replacement for Tomcat JULI, allowing Tomcat's internal logging to use SLF4J and Logback.
+Tomcat SLF4J Logback is a drop-in replacement for Tomcat JULI, allowing Tomcat's internal logging to use SLF4J and Logback.  Logback Access is provided for convenience only.
 
 ## Modules
 
