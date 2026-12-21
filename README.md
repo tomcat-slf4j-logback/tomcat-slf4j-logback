@@ -10,6 +10,11 @@ Tomcat SLF4J Logback is a drop in replacement to tomcat allowing full all intern
 
 This was the releases repository for the Tomcat Slf4j Logback Project.  Please refer to [tomcat-slf4j-logback](https://github.com/tomcat-slf4j-logback) top level project for access to specific repos.  Use maven central for downloads.
 
+## Supported Versions
+
+Active development currently targets Apache Tomcat 9, 10, and 11.
+Earlier Tomcat integrations are retained as legacy releases.
+
 ## LOGBACK NOTICE ##
 
 As of logback 1.1.7, it is no longer necessary to include `${catalina.home}` in server.xml for logback-access.  We have also realligned our code to better match logback in all ways.
@@ -19,19 +24,9 @@ Throughout this documentation you will read about the prior setup and the new se
 
 Drop in support 'server.xml' is correct on latest release.  Issues existed in tomcat 8.5 and 9.0 with Jasper listener being present.  Remove that listener to use older builds.
 
-## END OF LIFE NOTICE ##
-
-Tomcat 6 is now End of Life.  As such, we no longer support it via repo as we have released all we will for tomcat6.  Please use our downloads and/or checkout project before removal was performed at [f047273](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/commit/f0472736559b2b30038009e57593a7fe899929c9).
-
-Tomcat 7 is now End of Life.  As such, we no longer support it via repo as we have released all we will for tomcat7.  Please use our downloads and/or clone project module for tomcat7 to [build](https://github.com/tomcat-slf4j-logback/tomcat7-slf4j-logback).
-
-Tomcat 8 is now End of Life.  As such, we no longer support it via repo as we have released all we will for tomcat8.  Please use our downloads and/or checkout project before removal was performed at [bf0d9a2](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/commit/bf0d9a2b4af6502306ab0faa8eb7d0327a494f97).
-
-Tomcat 8.5 is now End of Life.  As such, we no longer support it via repo as we have released all we will for tomcat85.  Please use our downloads and/or clone project module for tomcat85 to [build](https://github.com/tomcat-slf4j-logback/tomcat85-slf4j-logback).
-
 ## Java Support ##
 
-Java 7 through 23 is supported.
+Java 11 through 27 is supported.
 
 ## RELEASES ##
 
@@ -50,6 +45,10 @@ Releases are grouped by tomcat version.  Pick the version most appropriate to yo
 
 
 ** deprecated releases **
+
+Releases for older Tomcat versions are retained for historical
+reference and remain available through Maven Central and GitHub.
+These versions are no longer actively maintained.
 
 [![tomcat6](https://img.shields.io/github/v/tag/tomcat-slf4j-logback/tomcat-slf4j-logback?label=tomcat6)](https://github.com/tomcat-slf4j-logback/tomcat-slf4j-logback/releases/tag/tomcat6)
 [![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat6-slf4j-logback/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.tomcat-slf4j-logback/tomcat6-slf4j-logback)
